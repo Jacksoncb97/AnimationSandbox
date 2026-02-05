@@ -1,0 +1,254 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Framework">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Gameplay">
+      <UniqueIdentifier>{1ca7cae4-7e51-4033-9264-17230b801d1e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data">
+      <UniqueIdentifier>{1f725e28-e7c8-4378-88d5-497ed262fa95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data\Audio">
+      <UniqueIdentifier>{715440d1-7d1d-437b-a68f-85c1e1e18fa1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data\Images">
+      <UniqueIdentifier>{d110166b-4dc6-44f5-878e-16d5ed13730c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data\Fonts">
+      <UniqueIdentifier>{d38110b9-8b7d-43d2-8607-f127ec1da2b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data\Shaders">
+      <UniqueIdentifier>{d313d83a-a76a-43c5-8c0c-881d2039f02e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data\Meshes">
+      <UniqueIdentifier>{e5e648ed-d77b-447d-92ab-440c454fbc1e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data\Animations">
+      <UniqueIdentifier>{5f2b01ba-ceea-4123-a30c-0c1347428e7d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data\ViewerConfigs">
+      <UniqueIdentifier>{8200f2b0-7871-478c-b9d7-7b2a3a12275c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data\Definitions">
+      <UniqueIdentifier>{ce529946-8640-47af-baab-7dafc572caa1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data\Animations\BruteAnims">
+      <UniqueIdentifier>{d3fe3760-b375-4fbd-a4d5-83f37ef21035}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main_Windows.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="App.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="GameCommon.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="ViewCamera.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="Grid.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="AnimViewer.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="BlendSpecification1D.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="BlendSpecification2D.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+    <ClCompile Include="ViewerConfig.cpp">
+      <Filter>Gameplay</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="App.hpp">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.hpp">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="GameCommon.hpp">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineBuildPreferences.hpp">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="ViewCamera.hpp">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="Grid.hpp">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimViewer.hpp">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="BlendSpecification1D.hpp">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="BlendSpecification2D.hpp">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+    <ClInclude Include="ViewerConfig.hpp">
+      <Filter>Gameplay</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="..\..\Run\Data\GameConfig.xml">
+      <Filter>Data</Filter>
+    </Xml>
+    <Xml Include="..\..\Run\Data\ViewerConfigs\Configs.xml">
+      <Filter>Data\ViewerConfigs</Filter>
+    </Xml>
+    <Xml Include="..\..\Run\Data\Definitions\BlendSpecifications1D.xml">
+      <Filter>Data\Definitions</Filter>
+    </Xml>
+    <Xml Include="..\..\Run\Data\Definitions\BlendSpecifications2D.xml">
+      <Filter>Data\Definitions</Filter>
+    </Xml>
+    <Xml Include="..\..\Run\Data\ViewerConfigs\FilesToLoad.xml">
+      <Filter>Data\ViewerConfigs</Filter>
+    </Xml>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="..\..\Run\Data\Audio\TestSound.mp3">
+      <Filter>Data\Audio</Filter>
+    </Media>
+    <Media Include="..\..\Run\Data\Audio\rifle-or-shotgun-reload-6787.mp3">
+      <Filter>Data\Audio</Filter>
+    </Media>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\Run\Data\Images\Test_StbiFlippedAndOpenGL.png">
+      <Filter>Data\Images</Filter>
+    </Image>
+    <Image Include="..\..\Run\Data\Images\TestSpriteSheet_8x2.png">
+      <Filter>Data\Images</Filter>
+    </Image>
+    <Image Include="..\..\Run\Data\Fonts\SquirrelFixedFont.png">
+      <Filter>Data\Fonts</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="..\..\Run\Data\Shaders\Default.hlsl">
+      <Filter>Data\Shaders</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\Run\Data\Shaders\testLit.hlsl">
+      <Filter>Data\Shaders</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\Run\Data\Shaders\DefaultSkinned.hlsl">
+      <Filter>Data\Shaders</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\Run\Data\Shaders\Toon.hlsl">
+      <Filter>Data\Shaders</Filter>
+    </FxCompile>
+    <FxCompile Include="..\..\Run\Data\Shaders\DefaultMorph.hlsl">
+      <Filter>Data\Shaders</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\Run\Data\Animations\idle_male.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\standard run.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\walking_male.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\Waving_male.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\reloading.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\rifle aiming idle_new.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\walking_aiming.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\left strafe walking.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\left strafe.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\right strafe walking.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\right strafe.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\idle_female.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Meshes\Swat.fbx">
+      <Filter>Data\Meshes</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\Opening.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\sword and shield slash.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Meshes\Paladin WProp J Nordstrom.fbx">
+      <Filter>Data\Meshes</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\Mma Kick.fbx">
+      <Filter>Data\Animations</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Meshes\Brute.fbx">
+      <Filter>Data\Meshes</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\BruteAnims\standing idle looking ver. 1.fbx">
+      <Filter>Data\Animations\BruteAnims</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\BruteAnims\standing idle looking ver. 2.fbx">
+      <Filter>Data\Animations\BruteAnims</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\BruteAnims\standing idle.fbx">
+      <Filter>Data\Animations\BruteAnims</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\BruteAnims\standing react large from left.fbx">
+      <Filter>Data\Animations\BruteAnims</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\BruteAnims\standing run forward.fbx">
+      <Filter>Data\Animations\BruteAnims</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\BruteAnims\standing walk forward.fbx">
+      <Filter>Data\Animations\BruteAnims</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\BruteAnims\crouch idle.fbx">
+      <Filter>Data\Animations\BruteAnims</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\BruteAnims\standing melee attack horizontal.fbx">
+      <Filter>Data\Animations\BruteAnims</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\BruteAnims\standing disarm over shoulder.fbx">
+      <Filter>Data\Animations\BruteAnims</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\BruteAnims\standing taunt chest thump.fbx">
+      <Filter>Data\Animations\BruteAnims</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Animations\BruteAnims\unarmed equip underarm.fbx">
+      <Filter>Data\Animations\BruteAnims</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Meshes\Ch03_nonPBR.fbx">
+      <Filter>Data\Meshes</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Meshes\Y Bot.fbx">
+      <Filter>Data\Meshes</Filter>
+    </None>
+  </ItemGroup>
+</Project>
